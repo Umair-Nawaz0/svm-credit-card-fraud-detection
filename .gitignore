@@ -1,0 +1,12 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Kaggle dataset (~150 MB, download it yourself; see README)
+creditcard.csv

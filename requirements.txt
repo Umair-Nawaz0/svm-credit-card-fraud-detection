@@ -1,0 +1,5 @@
+# Libraries imported in the analysis (see svm_credit_card_fraud_detection.pdf)
+pandas>=1.5
+scikit-learn>=1.0
+imbalanced-learn>=0.9
+jupyter
