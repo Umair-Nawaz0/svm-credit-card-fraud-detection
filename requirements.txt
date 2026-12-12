@@ -1,5 +1,5 @@
-# Libraries imported in the analysis (see svm_credit_card_fraud_detection.pdf)
+# Libraries imported by svm-credit-card-fraud-detection.ipynb/.py
 pandas>=1.5
 scikit-learn>=1.0
-imbalanced-learn>=0.9
+imbalanced-learn>=0.9  # SMOTE + imblearn Pipeline
 jupyter

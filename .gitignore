@@ -10,3 +10,4 @@ env/
 
 # Kaggle dataset (~150 MB, download it yourself; see README)
 creditcard.csv
+data/creditcard.csv
